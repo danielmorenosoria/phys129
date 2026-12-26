@@ -1,0 +1,6 @@
+awkward
+matplotlib
+numpy
+scipy
+scikit-learn
+uproot
